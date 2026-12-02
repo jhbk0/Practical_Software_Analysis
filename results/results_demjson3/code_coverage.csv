@@ -1,0 +1,721 @@
+fuzzer,input_count,line_coverage_pct
+Random,10,13.87
+Random,20,15.06
+Random,30,15.06
+Random,40,15.06
+Random,50,15.06
+Random,60,17.65
+Random,70,17.68
+Random,80,17.77
+Random,90,17.77
+Random,100,21.04
+Random,150,21.86
+Random,200,21.95
+Random,250,21.95
+Random,300,22.32
+Random,350,22.32
+Random,400,22.47
+Random,450,22.65
+Random,500,22.87
+Random,550,23.02
+Random,600,23.6
+Random,650,23.6
+Random,700,23.72
+Random,750,23.72
+Random,800,23.72
+Random,850,24.09
+Random,900,24.09
+Random,950,24.09
+Random,1000,24.15
+Random,1050,24.21
+Random,1100,24.21
+Random,1150,24.21
+Random,1200,24.27
+Random,1250,24.33
+Random,1300,24.36
+Random,1350,24.45
+Random,1400,24.45
+Random,1450,24.51
+Random,1500,24.51
+Random,1550,25.24
+Random,1600,25.24
+Random,1650,25.24
+Random,1700,25.24
+Random,1750,25.27
+Random,1800,25.27
+Random,1850,25.27
+Random,1900,25.27
+Random,1950,25.27
+Random,2000,25.27
+Normal,10,16.86
+Normal,20,20.82
+Normal,30,22.1
+Normal,40,22.13
+Normal,50,22.13
+Normal,60,22.13
+Normal,70,22.26
+Normal,80,22.26
+Normal,90,23.29
+Normal,100,23.29
+Normal,150,23.57
+Normal,200,23.93
+Normal,250,23.93
+Normal,300,23.93
+Normal,350,23.93
+Normal,400,24.66
+Normal,450,24.66
+Normal,500,24.66
+Normal,550,24.66
+Normal,600,24.66
+Normal,650,24.66
+Normal,700,24.7
+Normal,750,24.7
+Normal,800,24.7
+Normal,850,24.7
+Normal,900,24.73
+Normal,950,24.73
+Normal,1000,24.73
+Normal,1050,24.73
+Normal,1100,24.73
+Normal,1150,24.73
+Normal,1200,24.73
+Normal,1250,24.73
+Normal,1300,24.73
+Normal,1350,24.73
+Normal,1400,24.73
+Normal,1450,24.88
+Normal,1500,24.88
+Normal,1550,24.88
+Normal,1600,24.88
+Normal,1650,24.88
+Normal,1700,24.88
+Normal,1750,24.91
+Normal,1800,24.91
+Normal,1850,24.91
+Normal,1900,24.91
+Normal,1950,24.91
+Normal,2000,24.91
+Object 10%,10,17.29
+Object 10%,20,18.87
+Object 10%,30,18.87
+Object 10%,40,20.43
+Object 10%,50,21.43
+Object 10%,60,23.63
+Object 10%,70,23.66
+Object 10%,80,23.66
+Object 10%,90,23.66
+Object 10%,100,23.99
+Object 10%,150,24.12
+Object 10%,200,24.12
+Object 10%,250,24.63
+Object 10%,300,24.63
+Object 10%,350,24.63
+Object 10%,400,24.63
+Object 10%,450,24.63
+Object 10%,500,24.63
+Object 10%,550,24.63
+Object 10%,600,24.63
+Object 10%,650,24.63
+Object 10%,700,24.63
+Object 10%,750,24.63
+Object 10%,800,24.63
+Object 10%,850,24.63
+Object 10%,900,24.79
+Object 10%,950,24.79
+Object 10%,1000,24.79
+Object 10%,1050,24.79
+Object 10%,1100,24.79
+Object 10%,1150,24.82
+Object 10%,1200,24.82
+Object 10%,1250,24.82
+Object 10%,1300,24.82
+Object 10%,1350,24.82
+Object 10%,1400,24.82
+Object 10%,1450,24.82
+Object 10%,1500,24.82
+Object 10%,1550,24.82
+Object 10%,1600,24.82
+Object 10%,1650,24.82
+Object 10%,1700,24.82
+Object 10%,1750,24.82
+Object 10%,1800,24.82
+Object 10%,1850,24.88
+Object 10%,1900,24.88
+Object 10%,1950,24.88
+Object 10%,2000,24.88
+Object 25%,10,22.16
+Object 25%,20,22.16
+Object 25%,30,22.5
+Object 25%,40,22.65
+Object 25%,50,22.74
+Object 25%,60,22.77
+Object 25%,70,23.66
+Object 25%,80,23.72
+Object 25%,90,23.72
+Object 25%,100,23.9
+Object 25%,150,23.93
+Object 25%,200,23.93
+Object 25%,250,23.93
+Object 25%,300,24.7
+Object 25%,350,24.73
+Object 25%,400,24.73
+Object 25%,450,24.88
+Object 25%,500,24.88
+Object 25%,550,24.88
+Object 25%,600,24.88
+Object 25%,650,24.88
+Object 25%,700,24.88
+Object 25%,750,24.88
+Object 25%,800,24.88
+Object 25%,850,24.88
+Object 25%,900,24.88
+Object 25%,950,24.88
+Object 25%,1000,24.91
+Object 25%,1050,24.91
+Object 25%,1100,24.91
+Object 25%,1150,24.91
+Object 25%,1200,24.91
+Object 25%,1250,24.91
+Object 25%,1300,24.91
+Object 25%,1350,24.91
+Object 25%,1400,24.91
+Object 25%,1450,24.91
+Object 25%,1500,24.91
+Object 25%,1550,24.91
+Object 25%,1600,24.91
+Object 25%,1650,24.91
+Object 25%,1700,24.91
+Object 25%,1750,24.91
+Object 25%,1800,24.91
+Object 25%,1850,24.91
+Object 25%,1900,24.91
+Object 25%,1950,24.91
+Object 25%,2000,24.91
+Object 37%,10,19.85
+Object 37%,20,20.18
+Object 37%,30,21.28
+Object 37%,40,23.14
+Object 37%,50,23.14
+Object 37%,60,23.38
+Object 37%,70,23.38
+Object 37%,80,23.9
+Object 37%,90,23.9
+Object 37%,100,23.9
+Object 37%,150,23.9
+Object 37%,200,23.9
+Object 37%,250,23.93
+Object 37%,300,23.93
+Object 37%,350,23.93
+Object 37%,400,23.93
+Object 37%,450,23.93
+Object 37%,500,23.93
+Object 37%,550,24.15
+Object 37%,600,24.15
+Object 37%,650,24.15
+Object 37%,700,24.15
+Object 37%,750,24.15
+Object 37%,800,24.15
+Object 37%,850,24.15
+Object 37%,900,24.15
+Object 37%,950,24.15
+Object 37%,1000,24.15
+Object 37%,1050,24.15
+Object 37%,1100,24.15
+Object 37%,1150,24.15
+Object 37%,1200,24.15
+Object 37%,1250,24.15
+Object 37%,1300,24.7
+Object 37%,1350,24.7
+Object 37%,1400,24.7
+Object 37%,1450,24.7
+Object 37%,1500,24.7
+Object 37%,1550,24.7
+Object 37%,1600,24.7
+Object 37%,1650,24.7
+Object 37%,1700,24.7
+Object 37%,1750,24.7
+Object 37%,1800,24.7
+Object 37%,1850,24.7
+Object 37%,1900,24.7
+Object 37%,1950,24.7
+Object 37%,2000,24.7
+Object 46%,10,17.1
+Object 46%,20,17.1
+Object 46%,30,20.79
+Object 46%,40,20.79
+Object 46%,50,22.38
+Object 46%,60,22.84
+Object 46%,70,22.84
+Object 46%,80,22.84
+Object 46%,90,23.08
+Object 46%,100,23.2
+Object 46%,150,23.87
+Object 46%,200,23.93
+Object 46%,250,23.93
+Object 46%,300,23.93
+Object 46%,350,23.93
+Object 46%,400,23.93
+Object 46%,450,23.93
+Object 46%,500,24.45
+Object 46%,550,24.45
+Object 46%,600,24.45
+Object 46%,650,24.63
+Object 46%,700,24.66
+Object 46%,750,24.66
+Object 46%,800,24.66
+Object 46%,850,24.66
+Object 46%,900,24.66
+Object 46%,950,24.66
+Object 46%,1000,24.66
+Object 46%,1050,24.66
+Object 46%,1100,24.66
+Object 46%,1150,24.66
+Object 46%,1200,24.66
+Object 46%,1250,24.82
+Object 46%,1300,24.82
+Object 46%,1350,24.82
+Object 46%,1400,24.82
+Object 46%,1450,24.82
+Object 46%,1500,24.82
+Object 46%,1550,24.82
+Object 46%,1600,24.82
+Object 46%,1650,24.82
+Object 46%,1700,24.82
+Object 46%,1750,24.88
+Object 46%,1800,24.88
+Object 46%,1850,24.88
+Object 46%,1900,24.88
+Object 46%,1950,24.88
+Object 46%,2000,24.88
+Object 55%,10,22.29
+Object 55%,20,22.84
+Object 55%,30,23.2
+Object 55%,40,23.23
+Object 55%,50,23.23
+Object 55%,60,23.29
+Object 55%,70,23.29
+Object 55%,80,23.29
+Object 55%,90,23.29
+Object 55%,100,23.81
+Object 55%,150,23.84
+Object 55%,200,23.84
+Object 55%,250,23.84
+Object 55%,300,23.84
+Object 55%,350,23.9
+Object 55%,400,23.9
+Object 55%,450,23.9
+Object 55%,500,24.02
+Object 55%,550,24.18
+Object 55%,600,24.3
+Object 55%,650,24.3
+Object 55%,700,24.3
+Object 55%,750,24.85
+Object 55%,800,24.85
+Object 55%,850,24.85
+Object 55%,900,24.85
+Object 55%,950,24.85
+Object 55%,1000,24.85
+Object 55%,1050,24.85
+Object 55%,1100,24.85
+Object 55%,1150,24.85
+Object 55%,1200,24.85
+Object 55%,1250,24.85
+Object 55%,1300,24.85
+Object 55%,1350,24.85
+Object 55%,1400,24.85
+Object 55%,1450,24.85
+Object 55%,1500,24.85
+Object 55%,1550,24.85
+Object 55%,1600,24.85
+Object 55%,1650,24.85
+Object 55%,1700,24.85
+Object 55%,1750,24.85
+Object 55%,1800,24.85
+Object 55%,1850,24.85
+Object 55%,1900,24.85
+Object 55%,1950,24.85
+Object 55%,2000,24.85
+Object 75%,10,20.98
+Object 75%,20,21.68
+Object 75%,30,22.93
+Object 75%,40,22.93
+Object 75%,50,22.99
+Object 75%,60,22.99
+Object 75%,70,23.08
+Object 75%,80,23.17
+Object 75%,90,23.29
+Object 75%,100,23.29
+Object 75%,150,23.29
+Object 75%,200,24.02
+Object 75%,250,24.02
+Object 75%,300,24.02
+Object 75%,350,24.02
+Object 75%,400,24.02
+Object 75%,450,24.12
+Object 75%,500,24.12
+Object 75%,550,24.12
+Object 75%,600,24.12
+Object 75%,650,24.12
+Object 75%,700,24.12
+Object 75%,750,24.12
+Object 75%,800,24.12
+Object 75%,850,24.12
+Object 75%,900,24.12
+Object 75%,950,24.12
+Object 75%,1000,24.12
+Object 75%,1050,24.12
+Object 75%,1100,24.12
+Object 75%,1150,24.12
+Object 75%,1200,24.12
+Object 75%,1250,24.12
+Object 75%,1300,24.12
+Object 75%,1350,24.12
+Object 75%,1400,24.12
+Object 75%,1450,24.12
+Object 75%,1500,24.12
+Object 75%,1550,24.63
+Object 75%,1600,24.63
+Object 75%,1650,24.66
+Object 75%,1700,24.66
+Object 75%,1750,24.66
+Object 75%,1800,24.66
+Object 75%,1850,24.82
+Object 75%,1900,24.82
+Object 75%,1950,24.82
+Object 75%,2000,24.82
+Object 90%,10,17.8
+Object 90%,20,18.02
+Object 90%,30,18.05
+Object 90%,40,18.05
+Object 90%,50,18.05
+Object 90%,60,18.05
+Object 90%,70,18.23
+Object 90%,80,18.32
+Object 90%,90,18.32
+Object 90%,100,18.32
+Object 90%,150,21.89
+Object 90%,200,22.01
+Object 90%,250,22.16
+Object 90%,300,22.2
+Object 90%,350,23.05
+Object 90%,400,23.05
+Object 90%,450,23.05
+Object 90%,500,23.05
+Object 90%,550,23.11
+Object 90%,600,23.75
+Object 90%,650,23.75
+Object 90%,700,23.75
+Object 90%,750,23.78
+Object 90%,800,23.78
+Object 90%,850,23.81
+Object 90%,900,23.81
+Object 90%,950,23.81
+Object 90%,1000,23.81
+Object 90%,1050,23.81
+Object 90%,1100,23.81
+Object 90%,1150,23.81
+Object 90%,1200,23.81
+Object 90%,1250,23.81
+Object 90%,1300,23.81
+Object 90%,1350,23.96
+Object 90%,1400,23.96
+Object 90%,1450,23.96
+Object 90%,1500,23.96
+Object 90%,1550,23.96
+Object 90%,1600,23.96
+Object 90%,1650,23.96
+Object 90%,1700,23.96
+Object 90%,1750,23.96
+Object 90%,1800,24.09
+Object 90%,1850,24.09
+Object 90%,1900,24.09
+Object 90%,1950,24.09
+Object 90%,2000,24.09
+Object 100%,10,17.99
+Object 100%,20,17.99
+Object 100%,30,17.99
+Object 100%,40,17.99
+Object 100%,50,17.99
+Object 100%,60,17.99
+Object 100%,70,17.99
+Object 100%,80,17.99
+Object 100%,90,17.99
+Object 100%,100,17.99
+Object 100%,150,17.99
+Object 100%,200,17.99
+Object 100%,250,17.99
+Object 100%,300,17.99
+Object 100%,350,17.99
+Object 100%,400,17.99
+Object 100%,450,17.99
+Object 100%,500,17.99
+Object 100%,550,17.99
+Object 100%,600,17.99
+Object 100%,650,17.99
+Object 100%,700,17.99
+Object 100%,750,17.99
+Object 100%,800,17.99
+Object 100%,850,17.99
+Object 100%,900,17.99
+Object 100%,950,17.99
+Object 100%,1000,17.99
+Object 100%,1050,17.99
+Object 100%,1100,17.99
+Object 100%,1150,17.99
+Object 100%,1200,17.99
+Object 100%,1250,18.08
+Object 100%,1300,18.08
+Object 100%,1350,18.08
+Object 100%,1400,18.08
+Object 100%,1450,18.08
+Object 100%,1500,18.08
+Object 100%,1550,18.08
+Object 100%,1600,18.08
+Object 100%,1650,18.08
+Object 100%,1700,18.08
+Object 100%,1750,18.08
+Object 100%,1800,18.08
+Object 100%,1850,18.08
+Object 100%,1900,18.08
+Object 100%,1950,18.08
+Object 100%,2000,18.08
+Mutation 1-3,10,18.63
+Mutation 1-3,20,21.43
+Mutation 1-3,30,22.87
+Mutation 1-3,40,23.23
+Mutation 1-3,50,24.57
+Mutation 1-3,60,24.91
+Mutation 1-3,70,24.91
+Mutation 1-3,80,24.91
+Mutation 1-3,90,24.91
+Mutation 1-3,100,24.91
+Mutation 1-3,150,25.21
+Mutation 1-3,200,25.46
+Mutation 1-3,250,25.52
+Mutation 1-3,300,25.52
+Mutation 1-3,350,25.52
+Mutation 1-3,400,25.67
+Mutation 1-3,450,25.7
+Mutation 1-3,500,25.7
+Mutation 1-3,550,25.7
+Mutation 1-3,600,25.7
+Mutation 1-3,650,26.16
+Mutation 1-3,700,27.16
+Mutation 1-3,750,27.16
+Mutation 1-3,800,27.16
+Mutation 1-3,850,27.16
+Mutation 1-3,900,27.16
+Mutation 1-3,950,27.16
+Mutation 1-3,1000,27.16
+Mutation 1-3,1050,27.16
+Mutation 1-3,1100,27.16
+Mutation 1-3,1150,27.16
+Mutation 1-3,1200,27.16
+Mutation 1-3,1250,27.16
+Mutation 1-3,1300,27.16
+Mutation 1-3,1350,27.16
+Mutation 1-3,1400,27.23
+Mutation 1-3,1450,27.29
+Mutation 1-3,1500,27.29
+Mutation 1-3,1550,27.29
+Mutation 1-3,1600,27.29
+Mutation 1-3,1650,27.29
+Mutation 1-3,1700,27.29
+Mutation 1-3,1750,27.29
+Mutation 1-3,1800,27.29
+Mutation 1-3,1850,27.29
+Mutation 1-3,1900,27.35
+Mutation 1-3,1950,27.35
+Mutation 1-3,2000,27.35
+Mutation 2-5,10,21.59
+Mutation 2-5,20,22.96
+Mutation 2-5,30,23.02
+Mutation 2-5,40,24.36
+Mutation 2-5,50,24.57
+Mutation 2-5,60,24.57
+Mutation 2-5,70,24.79
+Mutation 2-5,80,24.94
+Mutation 2-5,90,25.4
+Mutation 2-5,100,25.4
+Mutation 2-5,150,26.34
+Mutation 2-5,200,26.34
+Mutation 2-5,250,26.55
+Mutation 2-5,300,26.55
+Mutation 2-5,350,26.95
+Mutation 2-5,400,26.95
+Mutation 2-5,450,27.13
+Mutation 2-5,500,27.32
+Mutation 2-5,550,27.32
+Mutation 2-5,600,27.32
+Mutation 2-5,650,27.5
+Mutation 2-5,700,27.65
+Mutation 2-5,750,27.65
+Mutation 2-5,800,27.74
+Mutation 2-5,850,28.17
+Mutation 2-5,900,28.17
+Mutation 2-5,950,28.17
+Mutation 2-5,1000,28.17
+Mutation 2-5,1050,28.2
+Mutation 2-5,1100,28.2
+Mutation 2-5,1150,28.2
+Mutation 2-5,1200,28.2
+Mutation 2-5,1250,28.2
+Mutation 2-5,1300,28.2
+Mutation 2-5,1350,28.2
+Mutation 2-5,1400,28.26
+Mutation 2-5,1450,28.26
+Mutation 2-5,1500,28.54
+Mutation 2-5,1550,28.54
+Mutation 2-5,1600,28.54
+Mutation 2-5,1650,28.54
+Mutation 2-5,1700,28.54
+Mutation 2-5,1750,28.6
+Mutation 2-5,1800,28.6
+Mutation 2-5,1850,28.6
+Mutation 2-5,1900,28.6
+Mutation 2-5,1950,28.6
+Mutation 2-5,2000,28.6
+Mutation 5-10,10,22.74
+Mutation 5-10,20,23.38
+Mutation 5-10,30,23.81
+Mutation 5-10,40,24.82
+Mutation 5-10,50,24.82
+Mutation 5-10,60,25.64
+Mutation 5-10,70,25.82
+Mutation 5-10,80,26.43
+Mutation 5-10,90,26.62
+Mutation 5-10,100,26.86
+Mutation 5-10,150,26.86
+Mutation 5-10,200,26.89
+Mutation 5-10,250,26.89
+Mutation 5-10,300,26.89
+Mutation 5-10,350,26.89
+Mutation 5-10,400,26.89
+Mutation 5-10,450,27.23
+Mutation 5-10,500,27.23
+Mutation 5-10,550,27.29
+Mutation 5-10,600,27.35
+Mutation 5-10,650,27.35
+Mutation 5-10,700,27.35
+Mutation 5-10,750,27.35
+Mutation 5-10,800,27.35
+Mutation 5-10,850,27.35
+Mutation 5-10,900,27.35
+Mutation 5-10,950,27.35
+Mutation 5-10,1000,27.35
+Mutation 5-10,1050,27.8
+Mutation 5-10,1100,27.8
+Mutation 5-10,1150,27.8
+Mutation 5-10,1200,27.8
+Mutation 5-10,1250,27.8
+Mutation 5-10,1300,27.84
+Mutation 5-10,1350,27.93
+Mutation 5-10,1400,27.93
+Mutation 5-10,1450,27.93
+Mutation 5-10,1500,27.93
+Mutation 5-10,1550,27.93
+Mutation 5-10,1600,27.96
+Mutation 5-10,1650,27.96
+Mutation 5-10,1700,27.96
+Mutation 5-10,1750,27.96
+Mutation 5-10,1800,27.96
+Mutation 5-10,1850,27.96
+Mutation 5-10,1900,27.96
+Mutation 5-10,1950,27.96
+Mutation 5-10,2000,27.96
+Mutation 4-6,10,22.96
+Mutation 4-6,20,24.39
+Mutation 4-6,30,24.6
+Mutation 4-6,40,25.0
+Mutation 4-6,50,25.03
+Mutation 4-6,60,25.24
+Mutation 4-6,70,25.7
+Mutation 4-6,80,25.79
+Mutation 4-6,90,25.85
+Mutation 4-6,100,25.88
+Mutation 4-6,150,25.95
+Mutation 4-6,200,26.13
+Mutation 4-6,250,26.13
+Mutation 4-6,300,26.13
+Mutation 4-6,350,26.16
+Mutation 4-6,400,26.16
+Mutation 4-6,450,26.16
+Mutation 4-6,500,26.4
+Mutation 4-6,550,26.4
+Mutation 4-6,600,26.4
+Mutation 4-6,650,26.92
+Mutation 4-6,700,26.92
+Mutation 4-6,750,26.92
+Mutation 4-6,800,26.92
+Mutation 4-6,850,27.62
+Mutation 4-6,900,27.93
+Mutation 4-6,950,27.93
+Mutation 4-6,1000,27.93
+Mutation 4-6,1050,27.93
+Mutation 4-6,1100,27.93
+Mutation 4-6,1150,28.32
+Mutation 4-6,1200,28.32
+Mutation 4-6,1250,28.32
+Mutation 4-6,1300,28.32
+Mutation 4-6,1350,28.32
+Mutation 4-6,1400,28.32
+Mutation 4-6,1450,28.32
+Mutation 4-6,1500,28.32
+Mutation 4-6,1550,28.32
+Mutation 4-6,1600,28.32
+Mutation 4-6,1650,28.32
+Mutation 4-6,1700,28.32
+Mutation 4-6,1750,28.41
+Mutation 4-6,1800,28.41
+Mutation 4-6,1850,28.41
+Mutation 4-6,1900,28.66
+Mutation 4-6,1950,28.66
+Mutation 4-6,2000,28.66
+Mutation 2-7,10,21.71
+Mutation 2-7,20,23.14
+Mutation 2-7,30,23.14
+Mutation 2-7,40,23.38
+Mutation 2-7,50,24.45
+Mutation 2-7,60,24.51
+Mutation 2-7,70,24.66
+Mutation 2-7,80,24.66
+Mutation 2-7,90,24.79
+Mutation 2-7,100,24.79
+Mutation 2-7,150,26.1
+Mutation 2-7,200,26.28
+Mutation 2-7,250,26.34
+Mutation 2-7,300,27.2
+Mutation 2-7,350,27.2
+Mutation 2-7,400,27.2
+Mutation 2-7,450,27.29
+Mutation 2-7,500,27.35
+Mutation 2-7,550,27.35
+Mutation 2-7,600,27.35
+Mutation 2-7,650,27.35
+Mutation 2-7,700,27.5
+Mutation 2-7,750,27.5
+Mutation 2-7,800,27.5
+Mutation 2-7,850,27.5
+Mutation 2-7,900,27.5
+Mutation 2-7,950,27.5
+Mutation 2-7,1000,27.5
+Mutation 2-7,1050,27.5
+Mutation 2-7,1100,27.5
+Mutation 2-7,1150,27.56
+Mutation 2-7,1200,27.56
+Mutation 2-7,1250,27.62
+Mutation 2-7,1300,27.62
+Mutation 2-7,1350,27.62
+Mutation 2-7,1400,27.62
+Mutation 2-7,1450,27.62
+Mutation 2-7,1500,27.62
+Mutation 2-7,1550,27.62
+Mutation 2-7,1600,27.62
+Mutation 2-7,1650,27.62
+Mutation 2-7,1700,27.62
+Mutation 2-7,1750,27.62
+Mutation 2-7,1800,27.62
+Mutation 2-7,1850,27.62
+Mutation 2-7,1900,27.62
+Mutation 2-7,1950,27.62
+Mutation 2-7,2000,27.62
