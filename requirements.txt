@@ -1,0 +1,8 @@
+fuzzingbook
+coverage
+tqdm
+demjson3
+json5
+json5kit
+matplotlib
+ipykernel
